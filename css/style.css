@@ -1,0 +1,78 @@
+/* 
+File: style.css
+GUI Assignment: Creating a dynamic multiplication table
+Matt Fox, UML CS, matthew_fox1@student.uml.edu
+Date: October 26, 2025
+Description: CSS styling for webpage.
+*/
+
+body {
+  font-family: "Courier New", monospace; 
+  margin: 30px;
+  background-color: #f2f7fa;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;   
+  gap: 20px;               
+  font-family: "Courier New", monospace; 
+  font-weight: bold;
+}
+
+
+button {
+  background-color: #d40000;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+}
+
+#tableContainer {
+  overflow: auto;
+  max-height: 500px;
+  background: white;
+}
+
+table {
+  border-collapse: collapse;
+  margin: auto;
+
+}
+
+th, td {
+  border: 3px solid #555;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #000000;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+th:first-child {
+  left: 0;
+}
+
